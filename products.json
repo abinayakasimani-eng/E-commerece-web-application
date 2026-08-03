@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Aurora Headphones",
+    "price": 1299,
+    "image": "🎧",
+    "category": "Audio",
+    "description": "Deep bass and noise cancellation for focused work and play."
+  },
+  {
+    "id": 2,
+    "name": "Nova Smart Watch",
+    "price": 899,
+    "image": "⌚",
+    "category": "Wearables",
+    "description": "Track fitness, sleep, and heart rate in a premium design."
+  },
+  {
+    "id": 3,
+    "name": "Luma Laptop Bag",
+    "price": 649,
+    "image": "🎒",
+    "category": "Accessories",
+    "description": "Smart compartments and water-resistant material for daily travel."
+  },
+  {
+    "id": 4,
+    "name": "Glow Desk Lamp",
+    "price": 499,
+    "image": "💡",
+    "category": "Home",
+    "description": "Adjustable brightness for focused work and cozy evenings."
+  }
+]

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <h1>Task Manager</h1>
+      <p>Simple CRUD task app with sign-in and responsive UI</p>
+    </header>
+
+    <section class="card login-card" id="loginSection">
+      <h2>Sign in</h2>
+      <form id="loginForm">
+        <label>
+          Username
+          <input type="text" id="usernameInput" autocomplete="username" required />
+        </label>
+        <label>
+          Password
+          <input type="password" id="passwordInput" autocomplete="current-password" required />
+        </label>
+        <div class="button-row">
+          <button type="submit" class="primary">Sign in</button>
+          <button type="button" id="registerButton" class="secondary">Register</button>
+        </div>
+      </form>
+      <p class="hint">Use any username and password. Data is stored locally in your browser.</p>
+    </section>
+
+    <main id="appContent" class="hidden">
+      <section class="card summary-card">
+        <div>
+          <h2 id="userGreeting">Welcome</h2>
+          <p>Manage tasks for your current session.</p>
+        </div>
+        <button id="logoutButton" class="secondary">Logout</button>
+      </section>
+
+      <section class="card task-form-card">
+        <h2>Create a task</h2>
+        <form id="taskForm">
+          <label>
+            Title
+            <input type="text" id="taskTitle" placeholder="Task title" required />
+          </label>
+          <label>
+            Due date
+            <input type="date" id="taskDueDate" />
+          </label>
+          <label>
+            Description
+            <textarea id="taskDescription" rows="3" placeholder="Optional description"></textarea>
+          </label>
+          <div class="button-row">
+            <button type="submit" class="primary">Add task</button>
+            <button type="button" id="clearFormButton" class="secondary">Clear</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card task-filter-card">
+        <div class="filter-row">
+          <div>
+            <button type="button" class="filter-button active" data-filter="all">All</button>
+            <button type="button" class="filter-button" data-filter="pending">Pending</button>
+            <button type="button" class="filter-button" data-filter="completed">Completed</button>
+          </div>
+          <input id="searchInput" type="search" placeholder="Search tasks" />
+        </div>
+      </section>
+
+      <section class="card task-list-card">
+        <h2>Tasks</h2>
+        <div id="taskList" class="task-list"></div>
+        <p id="emptyState" class="empty-state">No tasks yet. Add your first task!</p>
+      </section>
+    </main>
+  </div>
+
+  <template id="taskCardTemplate">
+    <article class="task-card">
+      <div class="task-card-header">
+        <div>
+          <h3 class="task-title"></h3>
+          <p class="task-meta"></p>
+        </div>
+        <button type="button" class="task-toggle-button">Done</button>
+      </div>
+      <p class="task-description"></p>
+      <div class="task-actions">
+        <button type="button" class="task-edit">Edit</button>
+        <button type="button" class="task-delete">Delete</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

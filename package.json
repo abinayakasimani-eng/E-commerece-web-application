@@ -1,0 +1,9 @@
+{
+  "name": "novacart-store",
+  "version": "1.0.0",
+  "description": "A clean e-commerce web app starter",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
